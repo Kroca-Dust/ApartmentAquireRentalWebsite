@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartment Aquire RENTAL - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="ApartmentAquire.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Apartment Aquire RENTAL</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#listings">Listings</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item">
+            <button class="btn btn-outline-light ms-2" data-bs-toggle="modal" data-bs-target="#authModal">Login / Sign Up</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="hero text-center d-flex align-items-center justify-content-center">
+    <div>
+        <h1 class="display-3">Your Next Home Awaits</h1>
+        <p class="lead">Premium living spaces at Apartment Aquire RENTAL.</p>
+        <a href="#listings" class="btn btn-primary btn-lg mt-3">View Listings</a>
+    </div>
+</section>
+
+<section id="listings" class="container py-5">
+    <div class="row">
+        <div class="col-md-3">
+            <div class="card p-3 mb-4">
+                <h5>Property Type</h5>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="typeStudio"><label class="form-check-label" for="typeStudio">Studio</label></div>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="typeApartment"><label class="form-check-label" for="typeApartment">Apartment</label></div>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="typeHouse"><label class="form-check-label" for="typeHouse">Housing Checkbox</label></div>
+                
+                <h5 class="mt-3">Rent Term</h5>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="termShort"><label class="form-check-label" for="termShort">Short-Term</label></div>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="termLong"><label class="form-check-label" for="termLong">Long-Term</label></div>
+
+                <h5 class="mt-3">Sq Size</h5>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="size1"><label class="form-check-label" for="size1">33cm-50cm</label></div>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="size2"><label class="form-check-label" for="size2">51cm-75cm</label></div>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="size3"><label class="form-check-label" for="size3">105cm-125cm</label></div>
+
+                <h5 class="mt-3">Budget</h5>
+                <div class="row">
+                    <div class="col-6"><input type="number" class="form-control form-control-sm" placeholder="Min"></div>
+                    <div class="col-6"><input type="number" class="form-control form-control-sm" placeholder="Max"></div>
+                </div>
+
+                <h5 class="mt-3">Search By</h5>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="searchSaved"><label class="form-check-label" for="searchSaved">Saved Lists</label></div>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="searchBlacklist"><label class="form-check-label" for="searchBlacklist">Blacklist</label></div>
+                <div class="form-check"><input class="form-check-input" type="checkbox" id="searchAvailable"><label class="form-check-label" for="searchAvailable">Available Properties</label></div>
+                
+                <button class="btn btn-primary w-100 mt-3">Search</button>
+            </div>
+        </div>
+
+        <div class="col-md-9">
+            <h2 class="text-center mb-4">Available Apartments</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://cdn.home-designing.com/wp-content/uploads/2014/06/white-modern-studio-design.jpeg" class="card-img-top portfolio-img" alt="Modern Studio">
+                        <div class="card-body">
+                            <h5 class="card-title">Modern Studio Apartment</h5>
+                            <p class="text-muted">Cubao, Philippines</p>
+                            <p class="card-text fw-bold">$1,500 / month</p>
+                            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#listingModal1">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img src="https://www.toptenrealestatedeals.com/wp-content/uploads/2019/11/Acqualina-43-1440x1037.jpg" class="card-img-top portfolio-img" alt="Luxury Condo">
+                        <div class="card-body">
+                            <h5 class="card-title">Luxury Condo</h5>
+                            <p class="text-muted">Makati, Philippines</p>
+                            <p class="card-text fw-bold">$2,500 / month</p>
+                            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#listingModal2">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="listingModal1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Modern Studio Apartment</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+            <div class="col-md-6">
+                <img src="https://cdn.home-designing.com/wp-content/uploads/2014/06/white-modern-studio-design.jpeg" class="img-fluid rounded mb-3" alt="Apartment 1">
+            </div>
+            <div class="col-md-6">
+                <p><strong>Location:</strong> Cubao, Philippines</p>
+                <div class="d-flex align-items-center mb-3">
+                    <img src="https://i.pravatar.cc/50?u=francisco" class="rounded-circle me-2" alt="Landlord">
+                    <div>
+                        <strong>Francisco R. Fern</strong><br>
+                        <small class="text-muted">Landlord</small>
+                    </div>
+                </div>
+                <h4 class="text-success">$1,500 / month</h4>
+                <p><strong>Description:</strong> This modern studio apartment is located in the heart of the city...</p>
+                <p><strong>Additional Notes:</strong> No pets allowed, No smoking/vaping.</p>
+            </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Back to Listings</button>
+        <button type="button" class="btn btn-outline-primary">Save to Listing</button>
+        <button type="button" class="btn btn-primary">Contact Owner</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="listingModal2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title">Luxury Condo</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="https://www.toptenrealestatedeals.com/wp-content/uploads/2019/11/Acqualina-43-1440x1037.jpg" class="img-fluid rounded mb-3" alt="Apartment 2">
+                </div>
+                <div class="col-md-6">
+                    <p><strong>Location:</strong> Makati, Philippines</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://i.pravatar.cc/50?u=maria" class="rounded-circle me-2" alt="Landlord">
+                        <div>
+                            <strong>Maria Santos</strong><br>
+                            <small class="text-muted">Landlord</small>
+                        </div>
+                    </div>
+                    <h4 class="text-success">$2,500 / month</h4>
+                    <p><strong>Description:</strong> High-end luxury condo in Makati.</p>
+                </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Back to Listings</button>
+            <button type="button" class="btn btn-outline-primary">Save to Listing</button>
+            <button type="button" class="btn btn-primary">Contact Owner</button>
+          </div>
+    </div>
+  </div>
+</div>
+
+<section id="about" class="py-5 bg-white">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>About Us</h2>
+                <p class="lead">Welcome to Apartment Aquire RENTAL, where we redefine modern living.</p>
+                <p>We provide high-quality, comfortable apartments designed for your lifestyle. Our dedicated team ensures a seamless rental experience from application to move-in.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://media.istockphoto.com/id/2170030427/photo/its-a-deal-we-are-buying-this-house.jpg?s=612x612&w=0&k=20&c=_pWVmvtZHjbj6GVzbgrVtGN98KlEeu5ICkO7ft-6-zQ=" class="img-fluid rounded" alt="About Us">
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Login or Sign Up</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" required>
+            </div>
+            <div class="d-grid gap-2">
+                <button type="submit" class="btn btn-primary">Login</button>
+                <button type="button" class="btn btn-outline-secondary">Sign Up</button>
+            </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-light text-center py-3">
+    <div class="container">
+        <p>&copy; 2026 Apartment Aquire RENTAL. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="ApartmentAquire.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    /* Dark overlay on the background image for readability */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=1600') no-repeat center center/cover;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-weight: 700;
+}
+
+/* --- Listings Section (New) --- */
+#listings {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Filter Sidebar */
+.card {
+    border: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.form-check-label {
+    cursor: pointer;
+}
+
+/* Property Cards */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* --- Detailed View Modals (New) --- */
+.modal-content {
+    border-radius: 10px;
+}
+
+/* --- About Section --- */
+#about {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+#about img {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+}
